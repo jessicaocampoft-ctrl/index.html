@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta - Jessica Ocampo</title>
+    <style>
+        :root { --fondo: #0a0f1e; --amarillo: #ffcc00; --blanco: #ffffff; }
+        body { background-color: var(--fondo); color: var(--blanco); font-family: 'Segoe UI', sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; margin: 0; overflow: hidden; }
+        .header { display: flex; align-items: center; justify-content: space-between; width: 90%; max-width: 800px; padding: 20px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 50px; }
+        .amarillo { color: var(--amarillo); text-transform: uppercase; font-size: 14px; letter-spacing: 1px; }
+        .perfil { border-left: 3px solid var(--amarillo); padding-left: 15px; display: flex; align-items: center; }
+        .logo { width: 60px; margin-right: 15px; }
+        .btn { padding: 15px 30px; font-size: 16px; font-weight: bold; border: none; border-radius: 5px; cursor: pointer; transition: 0.2s; }
+        .btn-si { background-color: var(--amarillo); color: black; }
+        .btn-no { background-color: #ffffff; color: #333; position: absolute; }
+        .container { text-align: center; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <div class="amarillo">Propuesta de Convenio</div>
+            <div style="font-size: 14px;">Readaptación Funcional</div>
+        </div>
+        <div class="perfil">
+            <img src="1 (4).png" alt="Logo" class="logo">
+            <div style="font-size: 11px; line-height: 1.2;">
+                <strong>Jessica Ocampo</strong><br>
+                Fisioterapeuta<br>
+                +57 313 6467945
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>¿Aceptas iniciar esta alianza estratégica?</h1>
+        <div style="height: 100px; position: relative; margin-top: 30px;">
+            <button class="btn btn-si" onclick="alert('¡Alianza confirmada! Próximamente nos pondremos en contacto. 🚀')">¡SÍ, CLARO!</button>
+            <button class="btn btn-no" id="btnNo" onmouseover="mover()">QUIZÁS LUEGO...</button>
+        </div>
+    </div>
+
+    <script>
+        function mover() {
+            const b = document.getElementById('btnNo');
+            const x = Math.random() * (window.innerWidth - 150);
+            const y = Math.random() * (window.innerHeight - 50);
+            b.style.left = x + 'px';
+            b.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
